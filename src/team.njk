@@ -42,6 +42,19 @@ description: "Das Team von Bösner Media: Niklas Bösner (Film, Foto, KI) und Ty
   </div>
 </section>
 
+<section class="section light" aria-labelledby="steckbrief-niklas-titel" style="background: var(--paper-50); padding-top: 96px; padding-bottom: 96px">
+  <div class="wrap split" style="align-items: start">
+    <div style="display: flex; flex-direction: column; gap: 20px">
+      <span class="eyebrow">Steckbrief</span>
+      <h2 id="steckbrief-niklas-titel" class="h-l">Niklas <span class="brand">im Detail.</span></h2>
+      <p class="lead" style="margin: 0">Der Mensch hinter der Kamera – und hinter den Leckerli.</p>
+    </div>
+    <dl class="steckbrief">
+      {% for s in t.niklas_steckbrief %}<div><dt>{{ s.frage }}</dt><dd>{{ s.antwort }}</dd></div>{% endfor %}
+    </dl>
+  </div>
+</section>
+
 <section class="section deep dark" aria-labelledby="steckbrief-titel">
   <div class="wrap split" style="align-items: start">
     <div style="display: flex; flex-direction: column; gap: 20px">
@@ -50,7 +63,7 @@ description: "Das Team von Bösner Media: Niklas Bösner (Film, Foto, KI) und Ty
       <p class="lead" style="margin: 0">Für alle, die schon immer wissen wollten, wer bei Bösner Media eigentlich für die gute Laune zuständig ist.</p>
     </div>
     <dl class="steckbrief">
-      {% for s in t.steckbrief %}<div><dt>{{ s.frage }}</dt><dd>{{ s.antwort }}</dd></div>{% endfor %}
+      {% for s in t.tyska_steckbrief %}<div><dt>{{ s.frage }}</dt><dd>{{ s.antwort }}</dd></div>{% endfor %}
     </dl>
   </div>
 </section>
@@ -61,8 +74,13 @@ description: "Das Team von Bösner Media: Niklas Bösner (Film, Foto, KI) und Ty
       <span class="eyebrow">Kennzahlen</span>
       <h2 id="zahlen-titel" class="h-display">Performance im Fokus<span class="brand">.</span></h2>
     </div>
+    <h3 class="zahlen-wer">{{ t.niklas_name }}</h3>
     <div class="numbers numbers-3">
-      {% for z in t.zahlen %}<div><div class="number"><span class="number-value">{{ z.wert }}</span>{% if z.einheit %}<span class="number-unit">{{ z.einheit }}</span>{% endif %}</div><p>{{ z.text }}</p></div>{% endfor %}
+      {% for z in t.niklas_zahlen %}<div><div class="number"><span class="number-value">{{ z.wert }}</span>{% if z.einheit %}<span class="number-unit">{{ z.einheit }}</span>{% endif %}</div><p>{{ z.text }}</p></div>{% endfor %}
+    </div>
+    <h3 class="zahlen-wer" style="margin-top: 64px">{{ t.hund_name }}</h3>
+    <div class="numbers numbers-3">
+      {% for z in t.tyska_zahlen %}<div><div class="number"><span class="number-value">{{ z.wert }}</span>{% if z.einheit %}<span class="number-unit">{{ z.einheit }}</span>{% endif %}</div><p>{{ z.text }}</p></div>{% endfor %}
     </div>
   </div>
 </section>

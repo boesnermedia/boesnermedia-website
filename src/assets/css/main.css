@@ -431,3 +431,4 @@ picture { display: contents; }
 .steckbrief dt { font-size: 12px; font-weight: 700; letter-spacing: 1.7px; text-transform: uppercase; color: var(--brand-text); padding-top: 3px; }
 .steckbrief dd { margin: 0; }
 @media (max-width: 560px) { .steckbrief > div { grid-template-columns: 1fr; gap: 4px; } .team-name { font-size: 30px; line-height: 34px; } }
+.zahlen-wer { margin: 0 0 16px; font-size: 12px; line-height: 16px; font-weight: 700; letter-spacing: 1.7px; text-transform: uppercase; color: var(--magenta-500); }

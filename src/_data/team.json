@@ -9,9 +9,39 @@
   "niklas_bild": "/assets/uploads/portrait-niklas.jpg",
   "hund_name": "Tyska",
   "hund_rolle": "Feelgood Manager",
-  "hund_text": "Sibirische Husky-Hündin und zuständig für Stimmung, Pausenkultur und Qualitätssicherung. Bellt nie, fordert aber konsequent Streicheleinheiten ein. Hat seit dem ersten Tag keinen Arbeitstag verpasst und noch nie eine Deadline gerissen – wobei sie auch noch nie eine hatte.",
+  "hund_text": "Sibirische Husky-Hündin und zuständig für Stimmung, Pausenkultur und Qualitätssicherung. Bellt nie – jault höchstens – und fordert konsequent Streicheleinheiten ein. Hat seit dem ersten Tag keinen Arbeitstag verpasst und noch nie eine Deadline gerissen – wobei sie auch noch nie eine hatte.",
   "hund_bild": "/assets/uploads/tyska-feelgood-manager.jpg",
-  "steckbrief": [
+  "niklas_steckbrief": [
+    {
+      "frage": "Position",
+      "antwort": "Gründer, Kameramann, Cutter, Fotograf – und offiziell Tyskas Chef (sagt er)"
+    },
+    {
+      "frage": "Arbeitszeiten",
+      "antwort": "Flexibel. Am produktivsten morgens und mittags – also bevor der Feelgood Manager die Gassirunde einfordert."
+    },
+    {
+      "frage": "Kernkompetenzen",
+      "antwort": "Technik verstehen, Emotion einfangen, Werkhalle und Rennstrecke zusammenbringen"
+    },
+    {
+      "frage": "Wochenenden",
+      "antwort": "An der Rennstrecke – mit über 1.000 Fotos pro Rennwochenende im Gepäck"
+    },
+    {
+      "frage": "Werkzeug",
+      "antwort": "Kamera, DaVinci Resolve und KI im täglichen Workflow"
+    },
+    {
+      "frage": "Streicheleinheiten",
+      "antwort": "Verteilt täglich – auf ausdrückliche Anweisung des Feelgood Managers"
+    },
+    {
+      "frage": "Vergütung",
+      "antwort": "Festpreis-Pakete statt Stundenzettel. Leckerli lehnt er dankend ab."
+    }
+  ],
+  "tyska_steckbrief": [
     {
       "frage": "Position",
       "antwort": "Feelgood Manager (unbefristet, Vollzeit, unkündbar)"
@@ -41,7 +71,24 @@
       "antwort": "Streicheleinheiten. Viele. Leckerli werden als Bonus akzeptiert."
     }
   ],
-  "zahlen": [
+  "niklas_zahlen": [
+    {
+      "wert": "50",
+      "einheit": "+",
+      "text": "Aufträge 2026 – Industrie, Maschinenbau, Radsport"
+    },
+    {
+      "wert": "1.000",
+      "einheit": "+",
+      "text": "Fotos pro Rennwochenende"
+    },
+    {
+      "wert": "2",
+      "einheit": "×",
+      "text": "USA in einem Jahr – dazu Italien, Frankreich und die Schweiz"
+    }
+  ],
+  "tyska_zahlen": [
     {
       "wert": "100",
       "einheit": "%",
@@ -50,7 +97,7 @@
     {
       "wert": "0",
       "einheit": "",
-      "text": "Mal gebellt"
+      "text": "Mal gebellt (gejault: regelmäßig)"
     },
     {
       "wert": "∞",
@@ -58,8 +105,8 @@
       "text": "Streicheleinheiten pro Tag (Ziel)"
     }
   ],
-  "zitat": "Wuff.",
-  "zitat_quelle": "Tyska, auf die Frage nach ihrer Vision für 2027",
+  "zitat": "Auuuuuuuuh.",
+  "zitat_quelle": "Tyska, auf die Frage nach ihrer Vision für 2027 (gebellt wird hier nicht – gejault schon)",
   "stellen_titel": "Offene Stellen",
   "stellen_text": "Aktuell keine. Bewerbungen um den Platz auf dem Teppich werden von Tyska persönlich geprüft – Leckerli im Anschreiben erhöhen die Chancen deutlich. Für Projekte und Kooperationen bin ich aber jederzeit offen."
 }

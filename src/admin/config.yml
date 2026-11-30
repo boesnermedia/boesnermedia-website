@@ -169,14 +169,27 @@ collections:
           - { label: Hund – Rolle, name: hund_rolle, widget: string }
           - { label: Hund – Text, name: hund_text, widget: text }
           - { label: Hund – Foto, name: hund_bild, widget: image, required: false }
-          - label: Steckbrief
-            name: steckbrief
+          - label: Steckbrief Niklas
+            name: niklas_steckbrief
             widget: list
             fields:
               - { label: Frage, name: frage, widget: string }
               - { label: Antwort, name: antwort, widget: string }
-          - label: Kennzahlen
-            name: zahlen
+          - label: Steckbrief Tyska
+            name: tyska_steckbrief
+            widget: list
+            fields:
+              - { label: Frage, name: frage, widget: string }
+              - { label: Antwort, name: antwort, widget: string }
+          - label: Kennzahlen Niklas
+            name: niklas_zahlen
+            widget: list
+            fields:
+              - { label: Wert, name: wert, widget: string }
+              - { label: Einheit, name: einheit, widget: string, required: false }
+              - { label: Text, name: text, widget: string }
+          - label: Kennzahlen Tyska
+            name: tyska_zahlen
             widget: list
             fields:
               - { label: Wert, name: wert, widget: string }
