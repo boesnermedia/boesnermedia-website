@@ -152,6 +152,40 @@ collections:
             fields:
               - { label: Titel, name: titel, widget: string }
               - { label: Text, name: text, widget: string }
+      - name: team
+        label: Team
+        file: src/_data/team.json
+        format: json
+        fields:
+          - { label: Kleine Zeile, name: eyebrow, widget: string }
+          - { label: Überschrift, name: titel, widget: string }
+          - { label: Überschrift (Magenta), name: titel_akzent, widget: string }
+          - { label: Einleitung, name: text, widget: text }
+          - { label: Niklas – Name, name: niklas_name, widget: string }
+          - { label: Niklas – Rolle, name: niklas_rolle, widget: string }
+          - { label: Niklas – Text, name: niklas_text, widget: text }
+          - { label: Niklas – Foto, name: niklas_bild, widget: image, required: false }
+          - { label: Hund – Name, name: hund_name, widget: string }
+          - { label: Hund – Rolle, name: hund_rolle, widget: string }
+          - { label: Hund – Text, name: hund_text, widget: text }
+          - { label: Hund – Foto, name: hund_bild, widget: image, required: false }
+          - label: Steckbrief
+            name: steckbrief
+            widget: list
+            fields:
+              - { label: Frage, name: frage, widget: string }
+              - { label: Antwort, name: antwort, widget: string }
+          - label: Kennzahlen
+            name: zahlen
+            widget: list
+            fields:
+              - { label: Wert, name: wert, widget: string }
+              - { label: Einheit, name: einheit, widget: string, required: false }
+              - { label: Text, name: text, widget: string }
+          - { label: Zitat, name: zitat, widget: string }
+          - { label: Zitat – Quelle, name: zitat_quelle, widget: string }
+          - { label: Offene Stellen – Titel, name: stellen_titel, widget: string }
+          - { label: Offene Stellen – Text, name: stellen_text, widget: text }
       - name: kontaktdaten
         label: Kontaktdaten
         file: src/_data/site.json

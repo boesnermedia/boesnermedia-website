@@ -1,0 +1,85 @@
+---
+layout: base.njk
+permalink: /team/
+title: "Team – Bösner Media aus Winnenden"
+description: "Das Team von Bösner Media: Niklas Bösner (Film, Foto, KI) und Tyska, Feelgood Manager mit vier Pfoten. Klein, schnell, eingespielt."
+---
+{% set t = team %}
+<section class="section dark" aria-labelledby="team-titel" style="padding-top: 96px">
+  <div class="wrap" style="display: flex; flex-direction: column; gap: 20px; max-width: 860px; margin-left: auto; margin-right: auto">
+    <span class="eyebrow">{{ t.eyebrow }}</span>
+    <h1 id="team-titel" class="h-paket" style="hyphens: manual; overflow-wrap: normal">{{ t.titel }}<br><span class="brand">{{ t.titel_akzent }}</span></h1>
+    <p class="lead">{{ t.text }}</p>
+  </div>
+</section>
+
+<section class="section light" aria-label="Teammitglieder">
+  <div class="wrap">
+    <div class="team-grid">
+      <article class="team-card">
+        <div class="team-foto">
+          {% if t.niklas_bild %}<img src="{{ t.niklas_bild }}" alt="Porträt {{ t.niklas_name }}" loading="lazy" style="object-position: center 20%">{% else %}<span class="placeholder">[Porträt Niklas]</span>{% endif %}
+        </div>
+        <div class="team-info">
+          <span class="eyebrow">{{ t.niklas_rolle }}</span>
+          <h2 class="team-name">{{ t.niklas_name }}</h2>
+          <p>{{ t.niklas_text }}</p>
+          <a class="link" href="/ueber-mich/">Mehr über mich</a>
+        </div>
+      </article>
+      <article class="team-card">
+        <div class="team-foto">
+          {% if t.hund_bild %}<img src="{{ t.hund_bild }}" alt="{{ t.hund_name }}, {{ t.hund_rolle }} bei Bösner Media" loading="lazy">{% else %}<span class="placeholder">[Foto {{ t.hund_name }}]</span>{% endif %}
+          <span class="team-badge" aria-hidden="true">Mitarbeiterin des Monats</span>
+        </div>
+        <div class="team-info">
+          <span class="eyebrow brand">{{ t.hund_rolle }}</span>
+          <h2 class="team-name">{{ t.hund_name }}</h2>
+          <p>{{ t.hund_text }}</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section deep dark" aria-labelledby="steckbrief-titel">
+  <div class="wrap split" style="align-items: start">
+    <div style="display: flex; flex-direction: column; gap: 20px">
+      <span class="eyebrow">Steckbrief</span>
+      <h2 id="steckbrief-titel" class="h-l">{{ t.hund_name }} <span class="brand">im Detail.</span></h2>
+      <p class="lead" style="margin: 0">Für alle, die schon immer wissen wollten, wer bei Bösner Media eigentlich für die gute Laune zuständig ist.</p>
+    </div>
+    <dl class="steckbrief">
+      {% for s in t.steckbrief %}<div><dt>{{ s.frage }}</dt><dd>{{ s.antwort }}</dd></div>{% endfor %}
+    </dl>
+  </div>
+</section>
+
+<section class="section light" aria-labelledby="zahlen-titel">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Kennzahlen</span>
+      <h2 id="zahlen-titel" class="h-display">Performance im Fokus<span class="brand">.</span></h2>
+    </div>
+    <div class="numbers numbers-3">
+      {% for z in t.zahlen %}<div><div class="number"><span class="number-value">{{ z.wert }}</span>{% if z.einheit %}<span class="number-unit">{{ z.einheit }}</span>{% endif %}</div><p>{{ z.text }}</p></div>{% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section light" aria-label="Zitat" style="background: var(--paper-50); padding-top: 80px; padding-bottom: 80px">
+  <div class="wrap" style="max-width: 980px">
+    <blockquote class="quote"><p>„{{ t.zitat }}“</p><footer class="small muted" style="margin-top: 16px">– {{ t.zitat_quelle }}</footer></blockquote>
+  </div>
+</section>
+
+<section class="academy accent" aria-labelledby="stellen-titel">
+  <div class="wrap">
+    <div style="display: flex; flex-direction: column; gap: 16px; max-width: 640px">
+      <span class="eyebrow plain" style="color: #fff">{{ t.stellen_titel }}</span>
+      <h2 id="stellen-titel" class="h-display">Lassen Sie uns kennenlernen.</h2>
+      <p style="margin: 0; font-size: 18px; line-height: 30px">{{ t.stellen_text }}</p>
+    </div>
+    <a class="btn btn-primary" href="/kontakt/">Potenzial-Analyse buchen</a>
+  </div>
+</section>

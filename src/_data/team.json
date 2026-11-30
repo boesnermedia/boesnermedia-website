@@ -1,0 +1,65 @@
+{
+  "eyebrow": "Team",
+  "titel": "Klein, schnell, eingespielt.",
+  "titel_akzent": "Und mit vier Pfoten.",
+  "text": "Bösner Media ist bewusst ein kleines Team: kurze Wege, eine Ansprechperson, kein Abstimmungs-Pingpong. Für große Produktionen hole ich erfahrene Partner dazu. Und dann ist da noch die Kollegin, die jeden Morgen als Erste im Büro ist.",
+  "niklas_name": "Niklas Bösner",
+  "niklas_rolle": "Gründer · Film, Foto, KI",
+  "niklas_text": "Plant, dreht, schneidet und berät. Kommt aus dem Radsport, versteht Technik und bringt beides zusammen – vom Konzept bis zum fertigen Clip.",
+  "niklas_bild": "/assets/uploads/portrait-niklas.jpg",
+  "hund_name": "Tyska",
+  "hund_rolle": "Feelgood Manager",
+  "hund_text": "Sibirische Husky-Hündin und zuständig für Stimmung, Pausenkultur und Qualitätssicherung. Bellt nie, fordert aber konsequent Streicheleinheiten ein. Hat seit dem ersten Tag keinen Arbeitstag verpasst und noch nie eine Deadline gerissen – wobei sie auch noch nie eine hatte.",
+  "hund_bild": "/assets/uploads/tyska-feelgood-manager.jpg",
+  "steckbrief": [
+    {
+      "frage": "Position",
+      "antwort": "Feelgood Manager (unbefristet, Vollzeit, unkündbar)"
+    },
+    {
+      "frage": "Rasse",
+      "antwort": "Sibirischer Husky – also mit Fell für jeden Außendreh, auch bei Minusgraden"
+    },
+    {
+      "frage": "Arbeitszeiten",
+      "antwort": "Immer da. Außer wenn jemand mit der Leine raschelt."
+    },
+    {
+      "frage": "Kernkompetenzen",
+      "antwort": "Moral heben, Pausen einfordern, Schreibtischfüße wärmen"
+    },
+    {
+      "frage": "Videocalls",
+      "antwort": "Drängt sich in jedem Call vor die Kamera – Kunden fragen inzwischen schon nach ihr"
+    },
+    {
+      "frage": "Lieblingsaufgabe",
+      "antwort": "Gestreichelt werden. Hört nicht auf, bevor sie aufhört – und sie hört nie auf."
+    },
+    {
+      "frage": "Vergütung",
+      "antwort": "Streicheleinheiten. Viele. Leckerli werden als Bonus akzeptiert."
+    }
+  ],
+  "zahlen": [
+    {
+      "wert": "100",
+      "einheit": "%",
+      "text": "Anwesenheit im Büro"
+    },
+    {
+      "wert": "0",
+      "einheit": "",
+      "text": "Mal gebellt"
+    },
+    {
+      "wert": "∞",
+      "einheit": "",
+      "text": "Streicheleinheiten pro Tag (Ziel)"
+    }
+  ],
+  "zitat": "Wuff.",
+  "zitat_quelle": "Tyska, auf die Frage nach ihrer Vision für 2027",
+  "stellen_titel": "Offene Stellen",
+  "stellen_text": "Aktuell keine. Bewerbungen um den Platz auf dem Teppich werden von Tyska persönlich geprüft – Leckerli im Anschreiben erhöhen die Chancen deutlich. Für Projekte und Kooperationen bin ich aber jederzeit offen."
+}
