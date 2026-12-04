@@ -432,3 +432,10 @@ picture { display: contents; }
 .steckbrief dd { margin: 0; }
 @media (max-width: 560px) { .steckbrief > div { grid-template-columns: 1fr; gap: 4px; } .team-name { font-size: 30px; line-height: 34px; } }
 .zahlen-wer { margin: 0 0 16px; font-size: 12px; line-height: 16px; font-weight: 700; letter-spacing: 1.7px; text-transform: uppercase; color: var(--magenta-500); }
+
+/* Zwei Einstiege unter der Headline */
+.hero-einstiege { list-style: none; padding: 0; margin: 28px 0 0; display: grid; gap: 12px; max-width: 560px; }
+.hero-einstiege a { display: block; min-height: 44px; padding: 12px 16px; border-left: 3px solid var(--magenta-500); color: inherit; text-decoration: none; }
+.hero-einstiege a:hover, .hero-einstiege a:focus-visible { background: rgba(255,255,255,.06); }
+.hero-einstiege strong { display: block; font-weight: 700; }
+.hero-einstiege span { display: block; font-size: 15px; opacity: .85; }

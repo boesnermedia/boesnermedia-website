@@ -17,7 +17,7 @@ scripts: ["/assets/js/anfrage.js"]
         <dd style="margin: 6px 0 0; display: flex; flex-wrap: wrap; gap: 4px 24px; font-size: 15px; font-weight: 700"><a class="tap" href="tel:{{ site.telefon_link }}">{{ site.telefon }}</a><a class="tap" href="mailto:{{ site.email }}">{{ site.email }}</a></dd></div>
       <div><dt class="eyebrow plain" style="color: var(--navy-900)">Adresse</dt><dd class="small muted" style="margin: 4px 0 0">{{ site.strasse }} · {{ site.ort }}</dd></div>
     </dl>
-    <p class="hint">Ich nutze Ihre Angaben nur, um Ihre Anfrage zu beantworten. Keine Weitergabe, kein Newsletter. Mehr in der <a href="/datenschutz/">Datenschutzerklärung</a>.</p>
+    <p class="hint">Ich nutze deine Angaben nur, um deine Anfrage zu beantworten. Keine Weitergabe, kein Newsletter. Mehr in der <a href="/datenschutz/">Datenschutzerklärung</a>.</p>
   </aside>
 
   <div class="form-card">
@@ -50,16 +50,16 @@ scripts: ["/assets/js/anfrage.js"]
       <input type="hidden" name="t" value="0">
 
       <fieldset>
-        <legend class="big">Sind Sie bereits Kunde?</legend>
+        <legend class="big">Bist du schon Kunde?</legend>
         <div class="choices">
           <label class="choice"><input type="radio" name="kundentyp" id="typ-neu" value="Neukunde"><span><b>Nein, ich bin neu</b><small>Neues Projekt oder Workshop</small></span></label>
           <label class="choice"><input type="radio" name="kundentyp" id="typ-bestand" value="Bestandskunde"><span><b>Ja, ich bin Kunde</b><small>Folgeauftrag, Änderung, Organisatorisches</small></span></label>
         </div>
-        <p class="hint before-type" style="margin-top: 14px">Danach sehen Sie nur die Fragen, die für Sie passen. Dauert rund 2 Minuten.</p>
+        <p class="hint before-type" style="margin-top: 14px">Danach siehst du nur die Fragen, die für dich passen. Dauert rund 2 Minuten.</p>
       </fieldset>
 
       <fieldset class="only-neu group">
-        <legend>Wofür interessieren Sie sich?</legend>
+        <legend>Wofür interessierst du dich?</legend>
         <div class="chips">
           {% for p in startseite.pakete.liste %}
           <label class="chip"><input type="radio" name="interesse" value="{{ p.name }}"><span>{{ p.feld }}</span></label>
@@ -96,7 +96,7 @@ scripts: ["/assets/js/anfrage.js"]
 
       <div class="only-bestand group">
         <div class="grid-2">
-          <div class="field"><label for="f-auftrag">Auftragsnummer <small>(optional)</small></label><input id="f-auftrag" name="auftragsnummer" placeholder="A2026048"><p class="hint">Steht auf Ihrem Angebot unter dem Paketnamen.</p></div>
+          <div class="field"><label for="f-auftrag">Auftragsnummer <small>(optional)</small></label><input id="f-auftrag" name="auftragsnummer" placeholder="A2026048"><p class="hint">Steht auf deinem Angebot unter dem Paketnamen.</p></div>
           <fieldset>
             <legend style="margin-bottom: 6px">Wie dringend?</legend>
             <div class="chips">
@@ -109,7 +109,7 @@ scripts: ["/assets/js/anfrage.js"]
       </div>
 
       <div class="after-type group">
-        <div class="field"><label for="f-msg">Nachricht</label><textarea id="f-msg" name="nachricht" rows="5" aria-describedby="err-msg" placeholder="Was haben Sie vor? Ziel, Zielgruppe, Ideen."></textarea><p class="error" id="err-msg"></p></div>
+        <div class="field"><label for="f-msg">Nachricht</label><textarea id="f-msg" name="nachricht" rows="5" aria-describedby="err-msg" placeholder="Was hast du vor? Ziel, Zielgruppe, Ideen."></textarea><p class="error" id="err-msg"></p></div>
         <p class="error" id="err-senden" role="alert"></p>
         <div class="form-actions">
           <button type="submit" class="btn btn-primary">Anfrage senden</button>

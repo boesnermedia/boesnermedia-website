@@ -1,7 +1,7 @@
 ---
 layout: base.njk
 title: "Bösner Media – Videoproduktion Winnenden für Industrie und Outdoor-Marken"
-description: Video, Content und KI-Know-how für Industrie- und Outdoor-Marken aus Winnenden – Dokumentation, technische Erklärvideos, Social Media Content, Unternehmenskommunikation sowie Workshops zu KI & Video im Marketing.
+description: Technik verstehen. Technik fühlen. Video, Content und KI-Know-how für Industrie, Maschinenbau sowie Bike- und Outdoor-Marken aus Winnenden – Dokumentation, technische Erklärvideos, Social Media Content, Unternehmenskommunikation sowie Workshops zu KI & Video im Marketing.
 ---
 {% set s = startseite %}
 {% set c = projekte.liste[0] %}
@@ -30,6 +30,11 @@ description: Video, Content und KI-Know-how für Industrie- und Outdoor-Marken a
         <a class="btn btn-primary" href="/kontakt/">{{ s.hero.button }}</a>
         <button type="button" class="btn btn-secondary" data-reel-open>▶ Showreel ansehen</button>
       </div>
+      {% if s.hero.einstiege %}
+      <ul class="hero-einstiege">
+        {% for e in s.hero.einstiege %}<li><a href="{{ e.link }}"><strong>{{ e.titel }}</strong><span>{{ e.text }}</span></a></li>{% endfor %}
+      </ul>
+      {% endif %}
     </div>
   </div>
 </section>
@@ -64,7 +69,7 @@ description: Video, Content und KI-Know-how für Industrie- und Outdoor-Marken a
       </article>
       {% endif %}{% endfor %}
     </div>
-    <p style="margin: 32px 0 0"><a class="tap muted" href="/ki-workshops/" style="text-decoration: none; font-size: 14px; font-weight: 500">Außerdem: THE LAB – Video-Marketing mit KI für Ihr Team →</a></p>
+    <p style="margin: 32px 0 0"><a class="tap muted" href="/ki-workshops/" style="text-decoration: none; font-size: 14px; font-weight: 500">Außerdem: THE LAB – Video-Marketing mit KI für dein Team →</a></p>
   </div>
 </section>
 

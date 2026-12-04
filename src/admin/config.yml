@@ -27,6 +27,14 @@ collections:
               - { label: Überschrift Zeile 2 (Magenta), name: titel_akzent, widget: string }
               - { label: Text, name: text, widget: text }
               - { label: Button, name: button, widget: string }
+              - label: Zwei Einstiege unter der Überschrift
+                name: einstiege
+                widget: list
+                required: false
+                fields:
+                  - { label: Titel, name: titel, widget: string }
+                  - { label: Text, name: text, widget: string }
+                  - { label: Link, name: link, widget: string }
               - { label: Loop-Video (kurz, ohne Ton), name: loop_video, widget: file, required: false }
               - { label: Standbild zum Loop, name: loop_bild, widget: image, required: false }
               - { label: Showreel (lang, mit Ton), name: showreel_video, widget: file, required: false }

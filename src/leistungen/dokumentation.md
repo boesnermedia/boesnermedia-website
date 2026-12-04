@@ -7,8 +7,8 @@ name: THE MOMENTUM
 feld: Dokumentation & Kampagne
 kurzname: Momentum
 eyebrow: "Dokumentation & Kampagne · Bike, Outdoor, Events"
-claim: "Geschichten mit Puls."
-intro: "Ein Launch, ein Athlet, ein Jubiläum – solche Momente passieren nur einmal. Ich bin mittendrin statt daneben und mache daraus eine Geschichte, die Gänsehaut erzeugt: als Film, Trailer, Social-Clips und Fotos."
+claim: "Menschen und Technik unter Druck."
+intro: "Ein Launch, ein Athlet, eine Inbetriebnahme – solche Momente passieren nur einmal. Im Radsport habe ich gelernt, nah dran zu sein und schnell zu reagieren. Diesen Blick bringe ich zu deinem Projekt und mache daraus eine Geschichte: als Film, Trailer, Social-Clips und Fotos."
 video: "/assets/uploads/simplon-new-york-attempt.mp4"
 video_poster: "/assets/uploads/simplon-pride-nyc.jpg"
 bild: "/assets/uploads/simplon-pride-nyc.jpg"
@@ -21,9 +21,9 @@ ziele:
   - titel: Momente festhalten
     text: "Events, Jubiläen und Meilensteine bleiben als Film erhalten."
 zielgruppe: "Bike- und Outdoor-Marken, Teams, Sponsoren und Unternehmen"
-dauer_satz: "Die Lieferzeit richtet sich nach dem Umfang – Sie erfahren sie verbindlich mit dem Angebot."
-ablauf_titel: "So entsteht Ihr Film"
-cta_titel: "Lassen Sie uns über Ihre Geschichte sprechen."
+dauer_satz: "Die Lieferzeit richtet sich nach dem Umfang – du erfährst sie verbindlich mit dem Angebot."
+ablauf_titel: "So entsteht dein Film"
+cta_titel: "Lass uns über deine Geschichte sprechen."
 varianten_eyebrow: "Drei Formate"
 varianten_titel: "Vom Event bis zur Doku-Kampagne"
 varianten:
@@ -45,7 +45,7 @@ varianten:
       - "Mehrere Drehtage"
       - "Doku von 10 bis 15 Minuten plus Trailer"
       - "Social-Clips und 150 Fotos"
-      - "Nutzungsrechte für Ihre Sponsoren"
+      - "Nutzungsrechte für deine Sponsoren"
 phasen:
   - titel: Pre-Production
     untertitel: Planung
@@ -53,7 +53,7 @@ phasen:
       - name: Briefing & Key-Moments
         text: "Wir legen fest, was unbedingt in den Film muss – der Start, die Rede, der Zieleinlauf."
       - name: Story & Drehplan
-        text: "Aus Ihrem Ablauf wird ein Drehplan. Ich weiß genau, wann ich wo stehen muss."
+        text: "Aus deinem Ablauf wird ein Drehplan. Ich weiß genau, wann ich wo stehen muss."
   - titel: Production
     untertitel: Der Dreh
     leistungen:
@@ -69,14 +69,14 @@ phasen:
       - name: Schnitt & Storytelling
         text: "Rhythmus und Dramaturgie, getragen von Musik und echtem Ton."
       - name: Color Grading
-        text: "Ein cineastischer Look, passend zu Ihrer Marke."
+        text: "Ein cineastischer Look, passend zu deiner Marke."
       - name: Alle Formate
         text: "Hauptfilm, Trailer und Hochformat-Clips für jeden Kanal."
 aufwand:
   - titel: "Kurzes Briefing"
     text: "Wir sprechen über Ziel, Ablauf und die wichtigsten Momente."
   - titel: "Zeitplan teilen"
-    text: "Sie schicken Ablauf oder Rennkalender – ich plane danach."
+    text: "Du schickst Ablauf oder Rennkalender – ich plane danach."
   - titel: "Zugang vor Ort"
     text: "Ein Ansprechpartner, der Türen öffnet und kurz erreichbar ist."
   - titel: "Gebündeltes Feedback"
@@ -107,5 +107,5 @@ faq:
   - frage: "Begleitest du auch Radrennen und Teams?"
     antwort: "Ja. Ich komme aus dem Radsport – Rennen, Teams und Athleten sind mein Zuhause."
   - frage: "Was kostet eine Produktion?"
-    antwort: "Das hängt von Format und Modulen ab. In der kostenlosen Potenzial-Analyse klären wir das und Sie bekommen danach ein Festpreis-Angebot."
+    antwort: "Das hängt von Format und Modulen ab. In der kostenlosen Potenzial-Analyse klären wir das und du bekommst danach ein Festpreis-Angebot."
 ---
