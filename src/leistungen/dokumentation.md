@@ -7,8 +7,8 @@ name: THE MOMENTUM
 feld: Dokumentation & Kampagne
 kurzname: Momentum
 eyebrow: "Dokumentation & Kampagne · Bike, Outdoor, Events"
-claim: "Geschichten mit Puls."
-intro: "Ein Launch, ein Athlet, ein Jubiläum – solche Momente passieren nur einmal. Ich bin mittendrin statt daneben und mache daraus eine Geschichte, die Gänsehaut erzeugt: als Film, Trailer, Social-Clips und Fotos."
+claim: "Menschen und Technik unter Druck."
+intro: "Ein Launch, ein Athlet, eine Inbetriebnahme – solche Momente passieren nur einmal. Im Radsport habe ich gelernt, nah dran zu sein und schnell zu reagieren. Diesen Blick bringe ich zu Ihrem Projekt und mache daraus eine Geschichte: als Film, Trailer, Social-Clips und Fotos."
 video: "/assets/uploads/simplon-new-york-attempt.mp4"
 video_poster: "/assets/uploads/simplon-pride-nyc.jpg"
 bild: "/assets/uploads/simplon-pride-nyc.jpg"

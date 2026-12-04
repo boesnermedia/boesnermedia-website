@@ -7,8 +7,8 @@ name: THE CONTENT SPRINT
 feld: Social Media Content
 kurzname: Content Sprint
 eyebrow: "Social Media Content · Marken, Händler, Employer Branding"
-claim: "Ein Drehtag, ein Monat Content."
-intro: "Sie wissen, dass Sie auf Social Media regelmäßig sichtbar sein müssen – aber Ihnen fehlt die Zeit zum ständigen Filmen. Ich drehe an einem Tag Videos in Serie, und Ihr Feed ist für Wochen gefüllt."
+claim: "Ein Drehtag, geplant wie eine Produktionslinie."
+intro: "Sie wissen, dass Sie auf Social Media regelmäßig sichtbar sein müssen – aber Ihnen fehlt die Zeit zum ständigen Filmen. Ich plane den Drehtag wie einen Produktionsablauf: klare Taktung, kein Leerlauf, jede Einstellung für mehrere Formate. Ihr Feed ist für Wochen gefüllt, und jeder Sprint wird besser als der letzte."
 video: "/assets/uploads/social-reel-simplon.mp4"
 video_poster: "/assets/uploads/social-reel-simplon.jpg"
 video_hochkant: true

@@ -1,14 +1,26 @@
 {
   "hero": {
     "eyebrow": "Video · Content · KI-Know-how · Winnenden",
-    "titel": "Performance",
-    "titel_akzent": "im Fokus.",
-    "text": "Video, Content und KI-Know-how für Industrie- und Outdoor-Marken, die echte Leistung zeigen – von der Werkbank über den Forst bis aufs Bike.",
+    "titel": "Technik verstehen.",
+    "titel_akzent": "Technik fühlen.",
+    "text": "Video, Dokumentation und Content für Industrie und Maschinenbau sowie Bike- und Outdoor-Marken. Vom Ingenieur hinter der Kamera.",
     "button": "Potenzial-Analyse buchen",
     "loop_video": "",
     "loop_bild": "/assets/uploads/radsport-wangen-feld.jpg",
     "showreel_video": "/assets/uploads/simplon-new-york-attempt.mp4",
-    "showreel_poster": "/assets/uploads/simplon-team-nyc.jpg"
+    "showreel_poster": "/assets/uploads/simplon-team-nyc.jpg",
+    "einstiege": [
+      {
+        "titel": "Industrie & Maschinenbau",
+        "text": "Komplexe Produkte verständlich machen, für Vertrieb, Support und Recruiting.",
+        "link": "/erklaervideos/"
+      },
+      {
+        "titel": "Bike & Outdoor",
+        "text": "Produkte inszenieren, die man fahren und erleben will, mit dem Blick aus dem Radsport.",
+        "link": "/dokumentation/"
+      }
+    ]
   },
   "kunden": {
     "zeile": "Für diese Unternehmen im Einsatz.",
@@ -16,13 +28,13 @@
   },
   "pakete": {
     "eyebrow": "Leistungen",
-    "titel": "Fünf Wege, Leistung",
+    "titel": "Fünf Wege, Technik",
     "titel_akzent": "sichtbar zu machen.",
     "liste": [
       {
         "feld": "Dokumentation & Kampagne",
         "name": "THE MOMENTUM",
-        "versprechen": "Geschichten mit Puls.",
+        "versprechen": "Menschen und Technik unter Druck.",
         "video": "/assets/uploads/simplon-vorschau.mp4",
         "link": "/dokumentation/",
         "bild": "/assets/uploads/simplon-vorschau.jpg"
@@ -38,7 +50,7 @@
       {
         "feld": "Social Media Content",
         "name": "THE CONTENT SPRINT",
-        "versprechen": "Ein Drehtag, ein Monat Content.",
+        "versprechen": "Ein Drehtag, geplant wie eine Produktionslinie.",
         "video": "/assets/uploads/social-vorschau.mp4",
         "link": "/social-media/",
         "bild": "/assets/uploads/social-vorschau.jpg"
@@ -46,7 +58,7 @@
       {
         "feld": "Unternehmens­kommunikation",
         "name": "THE STATEMENT",
-        "versprechen": "Klare Botschaften aus der Führungsebene.",
+        "versprechen": "Die Ruhe kommt vom Verstehen.",
         "video": "",
         "link": "/unternehmenskommunikation/",
         "bild": "/assets/uploads/ki-statement-setup.jpg",
@@ -55,7 +67,7 @@
       {
         "feld": "KI & Video im Marketing",
         "name": "THE LAB",
-        "versprechen": "Video-Marketing mit KI – selbst gemacht, aber richtig.",
+        "versprechen": "Aus der Praxis. Nicht aus dem Lehrbuch.",
         "video": "",
         "link": "/ki-workshops/",
         "nur_unterseiten": true
@@ -79,7 +91,7 @@
       },
       {
         "name": "Feedback",
-        "text": "Zwei Korrekturschleifen."
+        "text": "Erste Fassung früh, dann Feinschliff."
       },
       {
         "name": "Release",
@@ -89,7 +101,7 @@
   },
   "academy": {
     "eyebrow": "KI & Video im Marketing · THE LAB",
-    "titel": "Video-Marketing mit KI – selbst gemacht, aber richtig.",
+    "titel": "Aus der Praxis. Nicht aus dem Lehrbuch.",
     "text": "Ihr Team lernt, mit Smartphone und KI regelmäßig eigene Videos fürs Marketing zu produzieren – von der Idee bis zum fertigen Clip. Workshops für kleine und mittelständische Unternehmen, mit einem System, das auch danach funktioniert.",
     "button": "Mehr zu THE LAB",
     "link": "/ki-workshops/"
@@ -102,7 +114,7 @@
     "link": "/ueber-mich/"
   },
   "kontakt": {
-    "titel": "Jetzt loslegen",
+    "titel": "Weniger Worte. Mehr Ergebnis.",
     "text": "Erzählen Sie mir in 15 Minuten, was Sie vorhaben. Kostenlos und unverbindlich.",
     "bild": "/assets/uploads/portrait-niklas.jpg"
   },

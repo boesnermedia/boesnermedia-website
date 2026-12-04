@@ -7,8 +7,8 @@ name: THE STATEMENT
 feld: "Unternehmens­kommunikation"
 kurzname: Statement
 eyebrow: "Unternehmenskommunikation · Führung, HR, interne Kommunikation"
-claim: "Klare Botschaften aus der Führungsebene."
-intro: "Wenn die Geschäftsführung etwas zu sagen hat, muss es ankommen – bei allen Mitarbeitern, an allen Standorten. Ich produziere Statements, Interviews und Podcasts, die professionell wirken und verstanden werden."
+claim: "Die Ruhe kommt vom Verstehen."
+intro: "Wenn die Geschäftsführung oder Ihre Fachleute vor die Kamera gehen, muss die Botschaft ankommen. Als Wirtschaftsingenieur verstehe ich, worüber sie sprechen, und stelle die richtigen Rückfragen. Dazu kommt die Routine aus vielen Interview- und Podcast-Produktionen. Das gibt Ruhe und Sicherheit vor der Kamera."
 video: ""
 bild: "/assets/uploads/ki-statement-setup.jpg"
 bild_alt: "KI-generiertes Bild: Interview-Setup mit Kamera, Teleprompter, Softbox und leerem Sessel in einem Konferenzraum"

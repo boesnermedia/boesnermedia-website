@@ -7,7 +7,7 @@ name: THE LAB
 feld: KI & Video im Marketing
 kurzname: THE LAB
 eyebrow: "KI & Video im Marketing · Workshops für KMU"
-claim: "Video-Marketing mit KI – selbst gemacht, aber richtig."
+claim: "Aus der Praxis. Nicht aus dem Lehrbuch."
 intro: "Kein Budget für eine dauerhafte Agentur, keine Zeit, und KI-Tools überfordern eher, als dass sie helfen? In THE LAB lernt Ihr Team, mit Smartphone und KI regelmäßig eigene Videos fürs Marketing zu produzieren – von der Idee bis zum fertigen Clip. Mit einem System, das auch nach dem Workshop funktioniert."
 video: ""
 bild: "/assets/uploads/ki-workshop.jpg"
