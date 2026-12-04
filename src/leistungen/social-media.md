@@ -8,29 +8,29 @@ feld: Social Media Content
 kurzname: Content Sprint
 eyebrow: "Social Media Content · Marken, Händler, Employer Branding"
 claim: "Ein Drehtag, geplant wie eine Produktionslinie."
-intro: "Sie wissen, dass Sie auf Social Media regelmäßig sichtbar sein müssen – aber Ihnen fehlt die Zeit zum ständigen Filmen. Ich plane den Drehtag wie einen Produktionsablauf: klare Taktung, kein Leerlauf, jede Einstellung für mehrere Formate. Ihr Feed ist für Wochen gefüllt, und jeder Sprint wird besser als der letzte."
+intro: "Du weißt, dass du auf Social Media regelmäßig sichtbar sein musst – aber dir fehlt die Zeit zum ständigen Filmen. Ich plane den Drehtag wie einen Produktionsablauf: klare Taktung, kein Leerlauf, jede Einstellung für mehrere Formate. Dein Feed ist für Wochen gefüllt, und jeder Sprint wird besser als der letzte."
 video: "/assets/uploads/social-reel-simplon.mp4"
 video_poster: "/assets/uploads/social-reel-simplon.jpg"
 video_hochkant: true
 ziel_titel: "Wofür Unternehmen den Content Sprint einsetzen"
 ziele:
   - titel: Sichtbar bleiben
-    text: "Regelmäßige Posts, ohne dass Sie jede Woche selbst filmen müssen."
+    text: "Regelmäßige Posts, ohne dass du jede Woche selbst filmen musst."
   - titel: Mitarbeiter finden
-    text: "Echte Einblicke in Ihren Betrieb überzeugen Bewerber mehr als jede Anzeige."
+    text: "Echte Einblicke in deinen Betrieb überzeugen Bewerber mehr als jede Anzeige."
   - titel: Marke stärken
-    text: "Einheitlicher Look in Ihrem Corporate Design, Video für Video."
+    text: "Einheitlicher Look in deinem Corporate Design, Video für Video."
 zielgruppe: "Marken, Händler und Employer Branding"
-dauer_satz: "Ihre fertigen Videos bekommen Sie auf Wunsch innerhalb einer Woche nach dem Dreh."
-ablauf_titel: "So entstehen Ihre Videos"
-cta_titel: "Lassen Sie uns über Ihre Videos sprechen."
+dauer_satz: "Deine fertigen Videos bekommst du auf Wunsch innerhalb einer Woche nach dem Dreh."
+ablauf_titel: "So entstehen deine Videos"
+cta_titel: "Lass uns über deine Videos sprechen."
 varianten_eyebrow: "Drei Formate"
-varianten_titel: "So viel Content, wie Sie brauchen"
+varianten_titel: "So viel Content, wie du brauchst"
 varianten:
   - name: Drehtag + Serie
     fuer: "Der Klassiker"
     punkte:
-      - "Ein Drehtag bei Ihnen"
+      - "Ein Drehtag bei dir"
       - "10 fertige Videos im Hochformat"
   - name: Content-Pakete
     fuer: "Für jeden Bedarf"
@@ -38,16 +38,16 @@ varianten:
       - "Von 5 bis 30 Videos pro Paket"
       - "Auf Wunsch mit Storytelling, Motion Design und Untertiteln"
   - name: Schnitt-Service
-    fuer: "Wenn Sie selbst filmen"
+    fuer: "Wenn du selbst filmst"
     punkte:
-      - "Aus Ihrem Handy-Material"
+      - "Aus deinem Handy-Material"
       - "Bis zu 30 fertige Videos"
 phasen:
   - titel: Pre-Production
     untertitel: Strategie
     leistungen:
       - name: Themen & Skripte
-        text: "Ich schreibe Skripte mit starkem Einstieg – oder prüfe Ihre eigenen auf Social-Media-Tauglichkeit."
+        text: "Ich schreibe Skripte mit starkem Einstieg – oder prüfe deine eigenen auf Social-Media-Tauglichkeit."
       - name: Drehplan
         text: "Eine Shot-List, die aus einem Drehtag möglichst viele Videos holt."
   - titel: Production
@@ -67,19 +67,19 @@ phasen:
       - name: Untertitel
         text: "Eingebrannte Untertitel – denn die meisten schauen ohne Ton."
       - name: Musik & Rechte
-        text: "Lizenzierte Musik, freigegeben für Ihre Social-Media-Kanäle."
+        text: "Lizenzierte Musik, freigegeben für deine Social-Media-Kanäle."
 aufwand:
   - titel: "Kurzes Briefing"
     text: "Wir legen Ziele, Themen und Kanäle fest."
   - titel: "Skripte freigeben"
-    text: "Sie geben meine Skripte frei – oder liefern eigene, die ich prüfe."
+    text: "Du gibst meine Skripte frei – oder lieferst eigene, die ich prüfe."
   - titel: "Ein Tag Zeit"
-    text: "Ein Drehtag bei Ihnen, mit den Personen, die vor die Kamera sollen."
+    text: "Ein Drehtag bei dir, mit den Personen, die vor die Kamera sollen."
   - titel: "Gebündeltes Feedback"
     text: "Zwei Korrekturschleifen pro Video, am besten gesammelt pro Runde."
 inklusive:
   - "Komplettbetreuung vom Skript bis zum fertigen Schnitt"
-  - "Videos im Hochformat, passend zu Ihrem Corporate Design"
+  - "Videos im Hochformat, passend zu deinem Corporate Design"
   - "Untertitel in jedem Video"
   - "Lizenzierte Musik für Social Media"
   - "Lieferung auf Wunsch innerhalb einer Woche"
@@ -98,15 +98,15 @@ faq:
   - frage: "Wie viele Videos entstehen an einem Drehtag?"
     antwort: "Im Standard zehn. Weil Skripte und Drehplan vorher stehen, drehen wir alle Videos am Stück. Größere Pakete mit bis zu 30 Videos sind möglich."
   - frage: "Wer schreibt die Skripte?"
-    antwort: "Wie Sie möchten. Ich schreibe die Skripte aus Ihren Themen – oder prüfe Ihre eigenen vor dem Dreh auf Einstieg, Länge und Social-Media-Tauglichkeit."
+    antwort: "Wie du möchtest. Ich schreibe die Skripte aus deinen Themen – oder prüfe deine eigenen vor dem Dreh auf Einstieg, Länge und Social-Media-Tauglichkeit."
   - frage: "Wie schnell bekomme ich die Videos?"
     antwort: "Auf Wunsch innerhalb einer Woche nach dem Dreh."
   - frage: "Wir filmen schon selbst. Kannst du nur schneiden?"
-    antwort: "Ja. Mit dem Schnitt-Service mache ich aus Ihrem Handy-Material fertige Videos."
+    antwort: "Ja. Mit dem Schnitt-Service mache ich aus deinem Handy-Material fertige Videos."
   - frage: "Muss ich selbst vor die Kamera?"
-    antwort: "Nicht unbedingt. Das können Sie, Ihre Mitarbeiter oder auch nur Ihre Produkte und Arbeitsabläufe sein."
+    antwort: "Nicht unbedingt. Das kannst du sein, deine Mitarbeiter oder auch nur deine Produkte und Arbeitsabläufe sein."
   - frage: "Postest du die Videos auch?"
-    antwort: "Sie bekommen die fertigen Dateien und posten selbst. So bleiben Ihre Kanäle in Ihrer Hand."
+    antwort: "Du bekommst die fertigen Dateien und postest selbst. So bleiben deine Kanäle in deiner Hand."
   - frage: "Was kostet ein Content Sprint?"
-    antwort: "Das hängt von Anzahl der Videos und Modulen ab. In der kostenlosen Potenzial-Analyse klären wir das und Sie bekommen danach ein Festpreis-Angebot."
+    antwort: "Das hängt von Anzahl der Videos und Modulen ab. In der kostenlosen Potenzial-Analyse klären wir das und du bekommst danach ein Festpreis-Angebot."
 ---

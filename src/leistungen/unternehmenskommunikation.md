@@ -8,7 +8,7 @@ feld: "Unternehmens­kommunikation"
 kurzname: Statement
 eyebrow: "Unternehmenskommunikation · Führung, HR, interne Kommunikation"
 claim: "Die Ruhe kommt vom Verstehen."
-intro: "Wenn die Geschäftsführung oder Ihre Fachleute vor die Kamera gehen, muss die Botschaft ankommen. Als Wirtschaftsingenieur verstehe ich, worüber sie sprechen, und stelle die richtigen Rückfragen. Dazu kommt die Routine aus vielen Interview- und Podcast-Produktionen. Das gibt Ruhe und Sicherheit vor der Kamera."
+intro: "Wenn die Geschäftsführung oder deine Fachleute vor die Kamera gehen, muss die Botschaft ankommen. Als Wirtschaftsingenieur verstehe ich, worüber sie sprechen, und stelle die richtigen Rückfragen. Dazu kommt die Routine aus vielen Interview- und Podcast-Produktionen. Das gibt Ruhe und Sicherheit vor der Kamera."
 video: ""
 bild: "/assets/uploads/ki-statement-setup.jpg"
 bild_alt: "KI-generiertes Bild: Interview-Setup mit Kamera, Teleprompter, Softbox und leerem Sessel in einem Konferenzraum"
@@ -22,8 +22,8 @@ ziele:
   - titel: Wissen teilen
     text: "Interviews und Podcasts machen Expertise im Unternehmen hörbar."
 zielgruppe: "Geschäftsführung, HR und interne Kommunikation"
-ablauf_titel: "So entsteht Ihr Statement"
-cta_titel: "Lassen Sie uns über Ihre Botschaft sprechen."
+ablauf_titel: "So entsteht dein Statement"
+cta_titel: "Lass uns über deine Botschaft sprechen."
 varianten_eyebrow: "Drei Formate"
 varianten_titel: "Statement, Versammlung oder Podcast"
 varianten:
@@ -41,7 +41,7 @@ varianten:
   - name: THE PODCAST
     fuer: "Für Expertise zum Hören und Sehen"
     punkte:
-      - "Aufnahme bei Ihnen vor Ort"
+      - "Aufnahme bei dir vor Ort"
       - "Als Audio- oder Video-Podcast"
       - "Fertige Folge innerhalb von 2 Wochen"
 phasen:
@@ -51,12 +51,12 @@ phasen:
       - name: Briefing
         text: "Wir klären Botschaft, Zielgruppe und Format."
       - name: Skript & Teleprompter
-        text: "Ich bereite den Text für den Teleprompter vor – oder prüfe Ihren."
+        text: "Ich bereite den Text für den Teleprompter vor – oder prüfe deinen."
   - titel: Production
     untertitel: Die Aufnahme
     leistungen:
-      - name: Studio bei Ihnen
-        text: "Kamera, Licht und Ton werden in Ihrem Haus aufgebaut – kein Weg ins Studio nötig."
+      - name: Studio bei dir
+        text: "Kamera, Licht und Ton werden bei dir aufgebaut – kein Weg ins Studio nötig."
       - name: Sicher vor der Kamera
         text: "Ich führe durch die Aufnahme, damit sich jeder wohlfühlt."
   - titel: Post-Production
@@ -70,14 +70,14 @@ aufwand:
   - titel: "Kurzes Briefing"
     text: "Wir legen Botschaft und Format fest."
   - titel: "Text freigeben"
-    text: "Sie geben den Text frei – oder liefern ihn selbst."
+    text: "Du gibst den Text frei – oder lieferst ihn selbst."
   - titel: "Einen Raum stellen"
-    text: "Ein ruhiger Raum bei Ihnen reicht. Das Studio bringe ich mit."
+    text: "Ein ruhiger Raum bei dir reicht. Das Studio bringe ich mit."
   - titel: "Gebündeltes Feedback"
     text: "Zwei Korrekturschleifen, am besten mit einer Rückmeldung pro Runde."
 inklusive:
   - "Komplettbetreuung von der Planung bis zur fertigen Datei"
-  - "Aufnahme bei Ihnen vor Ort"
+  - "Aufnahme bei dir vor Ort"
   - "Lizenzierte Musik für die kommerzielle Nutzung"
   - "Zwei Korrekturschleifen"
   - "Zeitlich unbegrenzte Nutzungsrechte"
@@ -97,7 +97,7 @@ bausteine:
 beispiel: ""
 faq:
   - frage: "Ich bin nicht gern vor der Kamera. Klappt das trotzdem?"
-    antwort: "Ja. Mit Teleprompter müssen Sie nichts auswendig lernen, und ich führe ruhig durch die Aufnahme. Die meisten sind nach wenigen Minuten entspannt."
+    antwort: "Ja. Mit Teleprompter musst du nichts auswendig lernen, und ich führe ruhig durch die Aufnahme. Die meisten sind nach wenigen Minuten entspannt."
   - frage: "Bleiben interne Inhalte vertraulich?"
     antwort: "Selbstverständlich. Interne Produktionen zeige ich nie öffentlich."
   - frage: "Gibt es die Videos auch auf Englisch?"
@@ -105,5 +105,5 @@ faq:
   - frage: "Wie schnell ist eine Podcast-Folge fertig?"
     antwort: "Innerhalb von 2 Wochen nach der Aufnahme."
   - frage: "Was kostet eine Produktion?"
-    antwort: "Das hängt von Format und Modulen ab. In der kostenlosen Potenzial-Analyse klären wir das und Sie bekommen danach ein Festpreis-Angebot."
+    antwort: "Das hängt von Format und Modulen ab. In der kostenlosen Potenzial-Analyse klären wir das und du bekommst danach ein Festpreis-Angebot."
 ---

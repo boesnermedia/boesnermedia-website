@@ -8,17 +8,17 @@ feld: Technische Erklärvideos
 kurzname: Explainer
 eyebrow: "Technische Erklärvideos · Industrie, Hersteller, Schulung"
 claim: "Komplexe Technik, sofort verstanden."
-intro: "Als Wirtschaftsingenieur verstehe ich Ihre Technik ohne langes Briefing und stelle beim Dreh die richtigen Fragen. Daraus entstehen Videos, die Ihren Vertrieb beschleunigen, Händler und Mitarbeiter schulen und Ihren Support entlasten."
+intro: "Als Wirtschaftsingenieur verstehe ich deine Technik ohne langes Briefing und stelle beim Dreh die richtigen Fragen. Daraus entstehen Videos, die deinen Vertrieb beschleunigen, Händler und Mitarbeiter schulen und deinen Support entlasten."
 video: "/assets/uploads/explainer-fs44.mp4"
 video_poster: "/assets/uploads/explainer-fs44-poster.jpg"
 ziel_titel: "Wofür Unternehmen den Explainer einsetzen"
 ziele:
   - titel: Vertrieb beschleunigen
-    text: "Kunden verstehen Ihr Produkt, bevor das erste Gespräch beginnt."
+    text: "Kunden verstehen dein Produkt, bevor das erste Gespräch beginnt."
   - titel: Händler & Mitarbeiter schulen
     text: "Anwendung und Bedienung bleiben verständlich – in jeder Sprache."
   - titel: Support entlasten
-    text: "Wiederkehrende Fragen beantwortet das Video, nicht Ihr Team."
+    text: "Wiederkehrende Fragen beantwortet das Video, nicht dein Team."
 zielgruppe: "Industrie, Hersteller und Schulungsabteilungen"
 dauer: "weniger als 4 Wochen"
 varianten_eyebrow: "Drei Formate"
@@ -38,7 +38,7 @@ varianten:
   - name: Produkt-Pitches
     fuer: "Für viele Produkte in kurzer Zeit"
     punkte:
-      - "Studio-Setup bei Ihnen"
+      - "Studio-Setup bei dir"
       - "Kurze Pitch-Videos in Serie"
 phasen:
   - titel: Pre-Production
@@ -47,18 +47,18 @@ phasen:
       - name: Remote-Briefing
         text: "30 Minuten Video-Call: Ziele, Kernbotschaften und Inhalte vor dem Dreh."
       - name: Skript & Storyboard
-        text: "Ich schreibe das Skript und plane jede Szene – oder prüfe Ihr eigenes."
+        text: "Ich schreibe das Skript und plane jede Szene – oder prüfe dein eigenes."
       - name: Drehplan
-        text: "Eine Shot-List, damit der Dreh Ihren Betrieb so wenig wie möglich stört."
+        text: "Eine Shot-List, damit der Dreh deinen Betrieb so wenig wie möglich stört."
   - titel: Production
     untertitel: Der Dreh
     leistungen:
       - name: Cinematography
-        text: "Cinema-Kameras, räumliche Tiefe, Makro-Aufnahmen Ihrer Bauteile."
+        text: "Cinema-Kameras, räumliche Tiefe, Makro-Aufnahmen deiner Bauteile."
       - name: Mobiles Licht
         text: "Schnell ausgeleuchtete Arbeitsplätze, ohne laufende Prozesse anzuhalten."
       - name: One-Man-Squad
-        text: "Ein Spezialist statt großer Crew – agil und unauffällig in Ihrer Halle."
+        text: "Ein Spezialist statt großer Crew – agil und unauffällig in deiner Halle."
   - titel: Post-Production
     untertitel: Der Wert
     leistungen:
@@ -67,12 +67,12 @@ phasen:
       - name: Motion Design
         text: "Grafiken und Beschriftungen direkt am Bauteil."
       - name: Color Grading
-        text: "Professioneller Look, angepasst an Ihr Corporate Design."
+        text: "Professioneller Look, angepasst an dein Corporate Design."
 aufwand:
   - titel: "30 Minuten Briefing"
     text: "Ein Video-Call, in dem wir Ziel und Kernbotschaften festlegen."
   - titel: "Skript freigeben"
-    text: "Sie geben mein Skript frei – oder liefern ein eigenes, das ich prüfe."
+    text: "Du gibst mein Skript frei – oder lieferst ein eigenes, das ich prüfe."
   - titel: "Ein Ansprechpartner am Drehtag"
     text: "Jemand, der Zugang zu Halle und Maschinen hat – mehr nicht."
   - titel: "Gebündeltes Feedback"
@@ -84,7 +84,7 @@ inklusive:
   - "Zwei Korrekturschleifen"
   - "Zeitlich unbegrenzte Nutzungsrechte"
   - "Vertrauliche Projekte bleiben vertraulich"
-bausteine_text: "Jedes Projekt wird aus Modulen zusammengestellt. Was Ihr Video braucht, klären wir im Erstgespräch."
+bausteine_text: "Jedes Projekt wird aus Modulen zusammengestellt. Was dein Video braucht, klären wir im Erstgespräch."
 bausteine:
   - name: Weitere Sprachen
     text: "Untertitel pro Sprache – für internationale Händler und Teams."
@@ -103,7 +103,7 @@ faq:
   - frage: "Wie lange dauert ein Erklärvideo?"
     antwort: "Vom Briefing bis zum fertigen Video vergehen weniger als 4 Wochen. Den genauen Zeitplan legen wir im Briefing fest."
   - frage: "Wer schreibt das Skript?"
-    antwort: "Wie Sie möchten. Ich schreibe das Skript aus Ihren Inhalten – oder prüfe Ihr eigenes vor dem Dreh."
+    antwort: "Wie du möchtest. Ich schreibe das Skript aus deinen Inhalten – oder prüfe dein eigenes vor dem Dreh."
   - frage: "Muss unser Betrieb für den Dreh stillstehen?"
     antwort: "Nein. Ich drehe als One-Man-Squad mit mobilem Licht und plane so, dass laufende Prozesse möglichst nicht gestört werden."
   - frage: "Gibt es die Videos auch in anderen Sprachen?"
@@ -111,5 +111,5 @@ faq:
   - frage: "Bleiben unsere Inhalte vertraulich?"
     antwort: "Ja. Vertrauliche Projekte zeige ich nicht öffentlich. Diskretion ist für mich selbstverständlich."
   - frage: "Was kostet ein Erklärvideo?"
-    antwort: "Das hängt von Format und Modulen ab. In der kostenlosen Potenzial-Analyse klären wir das und Sie bekommen danach ein Festpreis-Angebot."
+    antwort: "Das hängt von Format und Modulen ab. In der kostenlosen Potenzial-Analyse klären wir das und du bekommst danach ein Festpreis-Angebot."
 ---

@@ -34,7 +34,7 @@
     if (e.target.name === "kundentyp") {
       setStep(2);
       var bestand = e.target.value === "Bestandskunde";
-      document.getElementById("f-msg").placeholder = bestand ? "Was sollen wir ändern oder ergänzen?" : "Was haben Sie vor? Ziel, Zielgruppe, Ideen.";
+      document.getElementById("f-msg").placeholder = bestand ? "Was sollen wir ändern oder ergänzen?" : "Was hast du vor? Ziel, Zielgruppe, Ideen.";
     }
     if (e.target.name === "interesse") showError("err-interesse", null, "");
     if (e.target.name === "anliegen") showError("err-anliegen", null, "");
@@ -42,9 +42,9 @@
 
   // Sofortige Rückmeldung, sobald ein Feld verlassen oder korrigiert wird
   var feldRegeln = {
-    "f-name": ["err-name", function (v) { return v ? "" : "Bitte geben Sie Ihren Namen ein."; }],
-    "f-firma": ["err-firma", function (v) { return v ? "" : "Bitte geben Sie Ihr Unternehmen ein."; }],
-    "f-mail": ["err-mail", function (v) { return /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v) ? "" : "Bitte prüfen Sie die E-Mail-Adresse, z. B. name@firma.de."; }],
+    "f-name": ["err-name", function (v) { return v ? "" : "Bitte gib deinen Namen ein."; }],
+    "f-firma": ["err-firma", function (v) { return v ? "" : "Bitte gib dein Unternehmen ein."; }],
+    "f-mail": ["err-mail", function (v) { return /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v) ? "" : "Bitte prüf die E-Mail-Adresse, z. B. name@firma.de."; }],
     "f-msg": ["err-msg", function (v) { return v ? "" : "Ein, zwei Sätze reichen."; }]
   };
   Object.keys(feldRegeln).forEach(function (id) {
@@ -60,16 +60,16 @@
     var typ = val("kundentyp");
     var errors = [];
     var checks = [
-      ["err-name", "f-name", val("name") ? "" : "Bitte geben Sie Ihren Namen ein."],
-      ["err-firma", "f-firma", val("unternehmen") ? "" : "Bitte geben Sie Ihr Unternehmen ein."],
-      ["err-mail", "f-mail", /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(val("email")) ? "" : "Bitte prüfen Sie die E-Mail-Adresse, z. B. name@firma.de."],
+      ["err-name", "f-name", val("name") ? "" : "Bitte gib deinen Namen ein."],
+      ["err-firma", "f-firma", val("unternehmen") ? "" : "Bitte gib dein Unternehmen ein."],
+      ["err-mail", "f-mail", /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(val("email")) ? "" : "Bitte prüf die E-Mail-Adresse, z. B. name@firma.de."],
       ["err-msg", "f-msg", val("nachricht") ? "" : "Ein, zwei Sätze reichen."]
     ];
-    if (typ === "Neukunde") checks.unshift(["err-interesse", null, val("interesse") ? "" : "Bitte wählen Sie, wofür Sie sich interessieren."]);
-    if (typ === "Bestandskunde") checks.unshift(["err-anliegen", null, val("anliegen") ? "" : "Bitte wählen Sie, worum es geht."]);
+    if (typ === "Neukunde") checks.unshift(["err-interesse", null, val("interesse") ? "" : "Bitte wähl, wofür du dich interessierst."]);
+    if (typ === "Bestandskunde") checks.unshift(["err-anliegen", null, val("anliegen") ? "" : "Bitte wähl, worum es geht."]);
     checks.forEach(function (c) { showError(c[0], c[1], c[2]); if (c[2]) errors.push(c); });
     showError("err-senden", null, errors.length
-      ? (errors.length === 1 ? "Bitte prüfen Sie das markierte Feld." : "Bitte prüfen Sie die " + errors.length + " markierten Felder.")
+      ? (errors.length === 1 ? "Bitte prüf das markierte Feld." : "Bitte prüf die " + errors.length + " markierten Felder.")
       : "");
     if (errors.length) {
       var first = errors[0][1] ? document.getElementById(errors[0][1]) : form.querySelector(typ === "Neukunde" ? 'input[name="interesse"]' : 'input[name="anliegen"]');
@@ -92,8 +92,8 @@
       danke.querySelector('[data-out="email"]').textContent = val("email");
       danke.querySelector('[data-out="anliegen"]').textContent = neu ? val("interesse") : val("anliegen");
       danke.querySelector('[data-out="danketext"]').textContent = neu
-        ? "Ihre Anfrage ist angekommen. Ich melde mich innerhalb von 24 Stunden mit zwei, drei Terminvorschlägen für die kostenlose Potenzial-Analyse. Eine Bestätigung ist schon in Ihrem Postfach."
-        : "Ihre Nachricht ist angekommen. Ich melde mich innerhalb von 24 Stunden zu Ihrem Anliegen. Eine Bestätigung ist schon in Ihrem Postfach.";
+        ? "Deine Anfrage ist angekommen. Ich melde mich innerhalb von 24 Stunden mit zwei, drei Terminvorschlägen für die kostenlose Potenzial-Analyse. Eine Bestätigung ist schon in deinem Postfach."
+        : "Deine Nachricht ist angekommen. Ich melde mich innerhalb von 24 Stunden zu deinem Anliegen. Eine Bestätigung ist schon in deinem Postfach.";
       form.hidden = true;
       danke.hidden = false;
       setStep(3);
@@ -102,7 +102,7 @@
 
     // Solange kein Server angebunden ist, sagt das Formular das ehrlich
     if (!endpoint) {
-      showError("err-senden", null, "Das Formular ist noch nicht freigeschaltet. Bitte schreiben Sie an info@boesnermedia.de oder rufen Sie an: +49 173 6094285.");
+      showError("err-senden", null, "Das Formular ist noch nicht freigeschaltet. Bitte schreib an info@boesnermedia.de oder ruf an: +49 173 6094285.");
       return;
     }
     var btn = form.querySelector('button[type="submit"]');
@@ -112,7 +112,7 @@
       .then(function (r) { if (!r.ok) throw new Error(); return r.json(); })
       .then(function (j) { if (!j || !j.ok) throw new Error(); fertig(); })
       .catch(function () {
-        showError("err-senden", null, "Das hat nicht geklappt. Ihre Angaben sind noch da – bitte versuchen Sie es noch einmal oder schreiben Sie an info@boesnermedia.de.");
+        showError("err-senden", null, "Das hat nicht geklappt. Deine Angaben sind noch da – bitte versuch es noch einmal oder schreib an info@boesnermedia.de.");
       })
       .finally(function () { btn.disabled = false; btn.textContent = "Anfrage senden"; });
   });

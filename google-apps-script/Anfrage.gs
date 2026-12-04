@@ -79,15 +79,15 @@ function doPost(e) {
     // 2. Bestätigung an den Kunden
     var satz = neu
       ? 'Ich melde mich innerhalb von 24 Stunden mit zwei, drei Terminvorschlägen für die kostenlose Potenzial-Analyse.'
-      : 'Ich melde mich innerhalb von 24 Stunden zu Ihrem Anliegen „' + (d.anliegen || 'Ihre Anfrage') + '“.';
+      : 'Ich melde mich innerhalb von 24 Stunden zu deinem Anliegen „' + (d.anliegen || 'deine Anfrage') + '“.';
     MailApp.sendEmail({
       to: d.email,
-      subject: 'Ihre Anfrage bei Bösner Media',
+      subject: 'Deine Anfrage bei Bösner Media',
       replyTo: EMPFAENGER,
       name: ABSENDER_NAME,
-      body: 'Guten Tag ' + d.name + ',\n\n'
-        + 'danke für Ihre Anfrage, sie ist bei mir angekommen. ' + satz + '\n\n'
-        + 'Ihre Angaben im Überblick:\n' + uebersicht + '\n\nIhre Nachricht:\n' + d.nachricht + '\n\n'
+      body: 'Hallo ' + d.name + ',\n\n'
+        + 'danke für deine Anfrage, sie ist bei mir angekommen. ' + satz + '\n\n'
+        + 'Deine Angaben im Überblick:\n' + uebersicht + '\n\nDeine Nachricht:\n' + d.nachricht + '\n\n'
         + SIGNATUR
     });
 
